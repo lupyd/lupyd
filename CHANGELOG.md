@@ -2,6 +2,26 @@
 
 What changed in each Lupyd release, newest first. Also at https://www.lupyd.com/changelog/. Downloads are on each [release](https://github.com/lupyd/lupyd/releases) and at https://www.lupyd.com/download/.
 
+## 1.2.2 (2026-11-27)
+
+Private channels in groups, and a cleaner, faster look across the app.
+
+### New
+
+- Private channels: a group's owner can make a new channel private and pick who's in it. It shows with a lock, and only its members see it or its messages. The owner adds and removes members in the channel's settings; giving a role See messages on the channel adds that role's members.
+
+### Improved
+
+- Menus, tooltips and the message menu open instantly; photos open and close instantly.
+- Messages from the same person are grouped, with a date line between days, and times follow your 12 or 24 hour setting.
+- The message box grows to several lines as you type. While you select messages, the selection bar takes its place.
+- Group settings, roles, invites and settings everywhere use plain, native-looking rows. Deleting a group or a role asks first.
+- Call controls fit on small phones.
+
+### Fixed
+
+- A chat or channel opens at its latest message, and a message you send no longer makes the list jump when it finishes sending.
+
 ## 1.2.1 (2026-11-20)
 
 A fix for deleted messages.
