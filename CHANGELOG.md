@@ -2,6 +2,25 @@
 
 What changed in each Lupyd release, newest first. Also at https://www.lupyd.com/changelog/. Downloads are on each [release](https://github.com/lupyd/lupyd/releases) and at https://www.lupyd.com/download/.
 
+## 1.2.3 (2026-12-15)
+
+Report a message, and pinning works again.
+
+### New
+
+- Report a message you received, in a chat or a group channel, from its menu: pick a reason and add details if you like. The message (and, if you leave it ticked, a few before it) goes to Lupyd's moderators unencrypted so they can read it; the other person isn't told. Lupyd checks the report against what was actually sent, so an edited report shows up as one.
+
+### Fixed
+
+- Pinning a message in a chat works again (it said "Message unavailable for pinning"), and pins reach the other person on the web too.
+- Group chats work again on a device you hadn't used for a while (two weeks on the web, three months in the app): messages it sent in groups were refused.
+- On the web, choosing a username no longer leaves you on that screen now and then.
+- Signing in or creating an account no longer fails when the connection drops for a moment: the app tries again.
+- Choosing a username no longer fails with a server error when the sign-in service is busy.
+- On phones, the keyboard opens when you tap the message box right after copying a message.
+- On phones, New chat has one search bar, the Groups page shows one Media button, and call shortcuts no longer appear in Settings.
+- Esc right after Ctrl+K leaves the search bar.
+
 ## 1.2.2 (2026-11-27)
 
 Private channels in groups, and a cleaner, faster look across the app.
